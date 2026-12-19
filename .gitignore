@@ -1,0 +1,4 @@
+data/
+logs/
+*.sqlite3
+.env
